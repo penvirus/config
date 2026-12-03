@@ -8,7 +8,9 @@ bind generic f move-page-down
 bind generic b move-page-up
 bind generic g move-first-line
 bind generic G move-last-line
-bind generic M :toggle diff-options --diff-merges=remerge
+bind generic M :set diff-options = --diff-merges=remerge
+bind generic P :set diff-options = --diff-merges=first-parent
+bind generic C :set diff-options =
 
 # color area fgcolor bgcolor [attributes]
 # See: http://www.calmar.ws/vim/256-xterm-24bit-rgb-color-chart.html
